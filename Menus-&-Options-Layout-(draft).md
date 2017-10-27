@@ -30,7 +30,7 @@
 
 > SPHERAS -> regarding New-> Link, the problem is that I've not found a way to select a folder or file with the same gtk selector.. you must before open the gtk selector decide what you want to select (file | folder), so you need two options :( 
 
-> SPHERAS -> Question: What means [x] To Grid? for me it seems just an option like now (align to grid), which is not a global configuration but a panel configuration. 
+> SPHERAS -> Question: Why Align to grid is a submenu? for me it seems just an option like now (align to grid). 
 
 > SPHERAS -> In fact, everything is moved to trash, the link in case it is a link (and you know it is a link because of the link icon). For me Move to Trash is better, I feel more secure. When I see Remove.. I feel like I can lose it.
 
