@@ -2,8 +2,6 @@
 
 - Checkboxes are checkbox options.
 
----
-
 ### Right click on desktop (in the future)
 - New >
   - Panel
