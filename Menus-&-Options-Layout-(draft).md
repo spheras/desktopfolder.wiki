@@ -11,6 +11,8 @@
   - [x] To Grid *(global)*
 - Preferences *(would open preferences dialog for app)*
 
+> SPHERAS -> It is needed also the Link Panel option.
+
 ### Panel header (when panel or panel header is hovered over)
 - Trash icon on the left (move panel to trash)
   - If it's a link, maybe we should use an close icon and call it "Remove" to reduce the possibility of someone thinking it will delete the folder?
