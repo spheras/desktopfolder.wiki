@@ -1,0 +1,1 @@
+See [#33](https://github.com/spheras/desktopfolder/issues/33) for now.
