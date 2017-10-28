@@ -80,6 +80,9 @@
 
   - **aljelly:** Maybe extra things like bold and shadow options could be added under gsettings (so anyone who's interested could change it in dconf-editor). Or we could add a gsettings option to enable showing it in the Appearance section (which would mean a one line command in the terminal, e.g.: `gsettings set com.github.spheras.desktopfolder enable-extra-appearance-settings true`
 
+    - **SPHERAS:** Yes, it can be used for those extra (global) hidden configuration. Let me put the text bold option, It is not global, and I use it a lot :cry: 
+
+
 - **SPHERAS:** we could open the ColorChooserDialog, instead to put there the selection.
 
 - **SPHERAS:** regarding automatic panel color, we first should check the technical possibility (I've seen in Android something like this, but I don't know how to do it with vala/lib linux env)
