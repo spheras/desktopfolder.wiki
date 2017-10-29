@@ -26,6 +26,7 @@
 
 ### Comments
 - **SPHERAS:** After working with the delete icon over the panel, I realize that it is easy to press it unintentionally, and there is no dialog.  Should we create a dialog like "Are you sure?"... it is in the trash after all, so .. not sure what is better.
+  - **aljelly:** Ctrl + Z on the desktop to undo?
 
 
 - **SPHERAS:** love this, the only is that I'm not sure if we should only show those icons over the header, or just over the panel in general (I'm afraid the user need to discover that only over the header appears those icons)
