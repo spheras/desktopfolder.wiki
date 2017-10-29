@@ -20,7 +20,7 @@
   - **aljelly:** Added
 
 ## Panel header *(when panel or panel header is hovered over)*
-- Trash icon on the left *- move panel to trash*
+- ~~~Trash icon on the left *- move panel to trash*~~~ Done
   - If it's a link, maybe we should use an close icon and call it "Remove" to reduce the possibility of someone thinking it will delete the folder?
 - Gear icon on the right *- panel properties/settings*
 
@@ -90,7 +90,7 @@
   - **aljelly:** Wingpanel can do this (try setting the background to 100% white). On certain desktop backgrounds it adds a transparent black bar behind itself (for contrast reasons).
 
 ## Preferences (global)
-- (nothing yet)
+- [ ] Icons on desktop *- because I'm thinking maybe we shouldn't show icons on the desktop by default*
 
 ### Comments
 
@@ -105,8 +105,8 @@
 ## Options that I'm not sure whether to be global or not
 
 - Align >
-  - [ ] Automatically *( - not sure if this should be global)*
-- [x] Lock *(this would lock the position and size of things to prevent accidental movement)*
+  - [ ] Automatically *- not sure if this should be global*
+- [x] Lock *- this would lock the position and size of things to prevent accidental movement*
 
 ### Comments
 
