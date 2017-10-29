@@ -58,6 +58,8 @@
   - **aljelly:** I recently changed the word for photos to "Remove" though to distinguish from "Delete", as in "Remove from desktop". As of recent the .dfp file is deleted instead of being moved to trash. The reason for that change was because you don't lose the image and it's easy to add back.
   - What I had in mind was deleting the link rather than moving to trash because in the same way there's no data loss and you can add it back. I guess we could explicitly use "Remove from desktop" if the link is deleted.
 
+    - **SPHERAS:** Ok, I understand. To be honest, I still prefer to send everything to trash and use only one word (remove or delete), because I'm afraid the user (stupid user like me, :smile:), need to think whats exactly the meaning with different nomenclature. You need to think also that there is no too much difference (or none?) in spanish for instance, remove and delete.. are translated usually as delete meaning. (as a test, go to google translator and put there "to remove a file or to delete a file" translated to spanish.. in fact we could translate remove as "quitar", but is strange)
+
 - **SPHERAS:** I agree with the idea to move new Panel|Photo|Note to the future desktop option... but meanwhile we must put it in each widget.. or create a wingpanel status icon.
 
 - **SPHERAS:** I would add to the color picker section a last box (multicolor or with an interrogation ? ) to open a gtk window rgba color selector. [Gtk.ColorChooserDialog]( https://valadoc.org/gtk+-3.0/Gtk.ColorChooserDialog.html)
