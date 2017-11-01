@@ -10,5 +10,6 @@
 * [[Translating]]
 
 ## <a name="sidebar-design"></a> Design
-* [Menus](https://github.com/spheras/desktopfolder/wiki/Menus)
-* [Configurable Options](https://github.com/spheras/desktopfolder/wiki/Configurable-Options)
+* [[Drafts]]
+* [[Menus]]
+* [[Configurable Options]]
