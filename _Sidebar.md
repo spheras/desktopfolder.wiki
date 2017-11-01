@@ -1,5 +1,13 @@
-[Home](https://github.com/spheras/desktopfolder/wiki)
+# Desktop Folder
+## <a name="sidebar-general"></a> General
+* [About](https://github.com/spheras/desktopfolder/wiki)
 
-[Contributing](https://github.com/spheras/desktopfolder/wiki/Contributing)
+## <a name="sidebar-contributing"></a> Contributing
+* [Contributing guidelines](https://github.com/spheras/desktopfolder/wiki/Contributing)
+* [Building and running](https://github.com/spheras/desktopfolder/wiki/Building-and-Running)
+* [Translating](https://github.com/spheras/desktopfolder/wiki/Translating)
+* [Packaging](https://github.com/spheras/desktopfolder/wiki/Packaging)
 
-[Design](https://github.com/spheras/desktopfolder/wiki/Design)
+## <a name="sidebar-design"></a> Design
+* [Menus](https://github.com/spheras/desktopfolder/wiki/Menus)
+* [Configurable Options](https://github.com/spheras/desktopfolder/wiki/Configurable-Options)
