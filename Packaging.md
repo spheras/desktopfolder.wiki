@@ -1,4 +1,4 @@
-### Building .deb
+## Building .deb
 Once you're ready to distribute, run this from the root directory of the project:
 ```
 debuild -uc -us
@@ -11,7 +11,7 @@ To execute the rules:
 ./debian/rules install
 ```
 
-### Snap creation
+## Snap creation
 Install snap if you don't already have it:
 ```
 sudo apt install snapcraft
