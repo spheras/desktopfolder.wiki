@@ -1,16 +1,20 @@
 # Downloading
 
-First, download the repository by cloning it with git:
+First, you'll need to download the repository by cloning it with git.
+
+If you're planning on making a contribution, **you'll need to fork the repo.** If you're not sure how to fork and maintain a repo, please look at GitHub's [fork a repo](https://help.github.com/articles/fork-a-repo/) page.
+
+Then download your fork of the repository by cloning it with git:
 ```bash
-git clone https://github.com/spheras/desktopfolder.git
+git clone https://github.com/YOUR_USERNAME/desktopfolder.git
 ```
 
 Make sure you have the dependencies:
 ```
-libgee-0.8-dev,
-libcairo2-dev,
-libjson-glib-dev,
-libgdk-pixbuf2.0-dev,
+libgee-0.8-dev
+libcairo2-dev
+libjson-glib-dev
+libgdk-pixbuf2.0-dev
 libwnck-3-dev
 libgtksourceview-3.0-dev
 meson
@@ -52,6 +56,8 @@ Then, add the debug arguments:
 meson configure -D vala_args=-g
 meson configure -D c_args=-g
 ```
+
+Next, we're going to download a debugging GUI.
 # Installing a debugger
 ## gdbgui (recommended)
 
@@ -69,12 +75,12 @@ gdbgui com.github.spheras.desktopfolder
 
 To enable debug messages, run `set environment G_MESSAGES_DEBUG =all` in gdbgui's console.
 
-gdbgui will go to the main method of the app (it will not be running yet). This allows you to add breakpoints to the code before running the application. To open a source file, click the dropdown menu and find the `.vala` file that you want.
+gdbgui will go to the main method of the app (it will not be running yet). This allows you to add [breakpoints](https://en.wikipedia.org/wiki/Breakpoint) to the code before running the application. To open a source file, start typing the name of the source file you want to open in the source file search box (e.g. `PhotoSettings`) and select the `.vala` file when you see it. If you want to look through all the source files, just type in `.vala` and they will all be listed.
 
 When you're ready, click the ↻ button at the top right (or press `r`) to start the application. At this point it will be loaded but paused. Either click ▶️ or ⬇ depending on what you want to do:
 
 - The ▶️ button (Continue, or `c` key) runs the application until it reaches a breakpoint.
-- The ⬇ arrow (Step, or `s` key) steps into the next function call. You will likely see machine instructions while using this, just continue stepping until you see the next part of the code (or use breakpoints).
+- The ⬇ arrow (Step, or `s` key) steps into the next function call. You will likely see machine instructions while using this, just continue stepping until you see the next part of the code (use breakpoints instead if you don't want to see the machine instructions).
 - To restart the application from the beginning, press the ↻ button (or `r` key) at the top right again.
 
 ### When you make a change to the code
