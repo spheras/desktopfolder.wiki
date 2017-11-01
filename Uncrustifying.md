@@ -27,7 +27,9 @@ uncrustify --replace --no-backup -c ../etc/uncrustify-elementary-vala.cfg */*.va
 
 Run uncrustify on the code with the above command before you commit your changes! This helps keeps the commit noise down.
 
-### Make sure you don't end comment lines with a \ (backslash)!
+### Note
+
+**Make sure you don't end comment lines with a \ (backslash)!**
 
 Otherwise uncrustify turns the next line into a comment as well:
 
