@@ -7,4 +7,4 @@ Issue at [#33](https://github.com/spheras/desktopfolder/issues/33).
 
 ## Drafts
 ### Menus & Options
-[Draft](https://github.com/spheras/desktopfolder/wiki/Menus-&-Options-Layout-(draft))
+[Draft](https://github.com/spheras/desktopfolder/wiki/Design:-Menus-&-Options-Layout-(draft))
