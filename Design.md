@@ -1,1 +1,10 @@
-See [#33](https://github.com/spheras/desktopfolder/issues/33) for now.
+Issue at [#33](https://github.com/spheras/desktopfolder/issues/33).
+
+#### Table of Contents
+- [Drafts](#drafts)
+  - [Menus & Options](#menus--options)
+
+
+## Drafts
+### Menus & Options
+[Draft](https://github.com/spheras/desktopfolder/wiki/Menus-&-Options-Layout-(draft))
