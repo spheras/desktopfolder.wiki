@@ -4,10 +4,10 @@
 
 ## <a name="sidebar-contributing"></a> Contributing
 * [[Contributing]]
-* [[Uncrustifying]]
 * [[Building and running]]
-* [[Translating]]
+* [[Uncrustifying]]
 * [[Packaging]]
+* [[Translating]]
 
 ## <a name="sidebar-design"></a> Design
 * [Menus](https://github.com/spheras/desktopfolder/wiki/Menus)
