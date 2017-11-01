@@ -71,11 +71,11 @@ To enable debug messages, run `set environment G_MESSAGES_DEBUG =all` in gdbgui'
 
 gdbgui will go to the main method of the app (it will not be running yet). This allows you to add breakpoints to the code before running the application. To open a source file, click the dropdown menu and find the `.vala` file that you want.
 
-When you're ready, click the ↻ button at the top right (or press `r`) to start the application.
+When you're ready, click the ↻ button at the top right (or press `r`) to start the application. At this point it will be loaded but paused. Either click ▶️ or ⬇ depending on what you want to do:
 
-- To restart the application from the beginning, press the ↻ button (or `r` key) at the top right again.
 - The ▶️ button (Continue, or `c` key) runs the application until it reaches a breakpoint.
 - The ⬇ arrow (Step, or `s` key) steps into the next function call. You will likely see machine instructions while using this, just continue stepping until you see the next part of the code (or use breakpoints).
+- To restart the application from the beginning, press the ↻ button (or `r` key) at the top right again.
 
 ### When you make a change to the code
 
