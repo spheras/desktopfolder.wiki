@@ -20,8 +20,6 @@ Test it with `uncrustify --version`. It should output `Uncrustify-0.65_f`.
 
 ## Using uncrustify
 
-Once it's working, [[see this page|using uncrustify]] to learn how to use it!
-
 To run uncrustify on the source files, navigate to `src/` and run uncrustify like this:
 ```bash
 uncrustify --replace --no-backup -c ../etc/uncrustify-elementary-vala.cfg */*.vala *.vala
