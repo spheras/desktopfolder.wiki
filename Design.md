@@ -1,6 +1,6 @@
 Issue at [#33](https://github.com/spheras/desktopfolder/issues/33).
 
-#### Table of Contents
+### Table of Contents
 - [Drafts](#drafts)
   - [Menus & Options](#menus--options)
 
