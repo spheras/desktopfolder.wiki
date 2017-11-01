@@ -71,9 +71,9 @@ To enable debug messages, run `set environment G_MESSAGES_DEBUG =all` in gdbgui'
 
 gdbgui will pause the program just before it starts running. This allows you to add breakpoints to the code before running the application. To open a source file, click the dropdown menu and open the `.vala` file that is wanted.
 
-If you make a change and want to build and reload the debugger:
+If you make a change, all you have to do is rebuild the app and reload the debugger:
 - `sudo ninja install`
-- Refresh the page (`F5`). Press Leave Page (`Enter`) if it asks you to confirm.
+- Refresh the page with `F5`. Press Leave Page with `Enter` if it asks you to confirm.
 
 ## Nemiver
 Nemiver is GNOME's debugger GUI. Install Nemiver with `sudo apt install nemiver`.
