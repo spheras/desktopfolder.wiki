@@ -1,5 +1,25 @@
-## Building and running
-### Building for the first time
+# Downloading
+
+First, download the repository by cloning it with git:
+```bash
+git clone https://github.com/spheras/desktopfolder.git
+```
+
+Make sure you have the dependencies:
+```
+libgee-0.8-dev,
+libcairo2-dev,
+libjson-glib-dev,
+libgdk-pixbuf2.0-dev,
+libwnck-3-dev
+libgtksourceview-3.0-dev
+meson
+valac
+```
+
+# Building and running
+## Building for the first time
+Next, you'll need to configure the build environment.
 ```bash
 meson build
 cd build
@@ -7,24 +27,75 @@ meson configure -D prefix=/usr
 ```
 This configures the build environment in the `build` directory and navigates inside it.
 
-### Build, install and run the app with debug messages
+## Build, install and run the app with debug messages
+Finally, install and run Desktop Folder. Using `env G_MESSAGES_DEBUG=all` enables the output of debug messages.
 ```bash
 sudo ninja install && env G_MESSAGES_DEBUG=all com.github.spheras.desktopfolder
 ```
-If using Nemiver use the one-liner [here](#build-install-and-run-the-app-with-nemiver).
+If you're translating, you can stop here! Follow the rest of the instructions at [[Translating]].
 
-## Running with a debugger
-### Install Nemiver
-Nemiver is GNOME's GUI debugger. It can be really useful for locating the source of crashes and bugs.
+# Running with a debugger
+A debugger can be really useful for locating the source of crashes and bugs.
+## Configure the build environment
+To get the most out of the debugger, you'll want to enable including debug information (e.g. variables) with the build. To do this, we're going to create a separate build directory.
 
-Install nemiver with `sudo apt install nemiver`.
+Go to the root directory of the repository, and configure the build environment as before, except in the `debug` directory:
+```bash
+meson debug
+cd debug
+meson configure -D prefix=/usr
+```
+This configures the debug build environment in the `debug` directory and navigates inside it.
+
+Then, add the debug arguments:
+```
+meson configure -D vala_args=-g
+meson configure -D c_args=-g
+```
+# Installing a debugger
+## gdbgui (recommended)
+
+[gdbgui](https://github.com/cs01/gdbgui) is a debugger that runs in the browser.
+
+### Installing gdbgui
+```bash
+sudo pip install gdbgui --upgrade
+```
+### Using gdbgui
+Once you've installed gdbgui, run it with the Desktop Folder binary as an argument:
+```bash
+gdbgui com.github.spheras.desktopfolder
+```
+
+To enable debug messages, run `set environment G_MESSAGES_DEBUG =all` in gdbgui's console.
+
+gdbgui will pause the program just before it starts running. This allows you to add breakpoints to the code before running the application. To open a source file, click the dropdown menu and open the `.vala` file that is wanted.
+
+If you make a change and want to build and reload the debugger:
+- `sudo ninja install`
+- Refresh the page (`F5`). Press Leave Page (`Enter`) if it asks you to confirm.
+
+## Nemiver
+Nemiver is GNOME's debugger GUI. Install Nemiver with `sudo apt install nemiver`.
+
+You might also need `glibc-source`. Install with `sudo apt install glibc-source`.
 
 ### Build, install and run the app with Nemiver
+Once you have Nemiver installed and have configured the debug build directory, use this one-liner command (instead of the one above) to run Desktop Folder with the debugger:
 ```bash
 sudo ninja install && env G_MESSAGES_DEBUG=all nemiver com.github.spheras.desktopfolder
 ```
 
-### GTK Inspector
+### Using Nemiver
+Nemiver will pause the program just before it starts running. This allows you to add breakpoints to the code before running the application. To open a source file:
+
+- Press Ctrl - O (or File -> "Open Source File..."
+- Click "Select from File System"
+- Go back one directory (click the tab before `build`)
+- Go to the `src/` folder
+- Find and open the source file you want.
+
+# GTK Inspector
 To enable the GTK Inspector on your elementary installation:
 ```bash
 gsettings set org.gtk.Settings.Debug enable-inspector-keybinding true
