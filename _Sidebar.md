@@ -9,7 +9,7 @@
 * [[Packaging]]
 * [[Translating]]
 
-## <a name="sidebar-design"></a> Design
+## <a name="sidebar-design"></a> Design documents
 * [[Drafts]]
 * [[Menus]]
 * [[Configurable Options]]
