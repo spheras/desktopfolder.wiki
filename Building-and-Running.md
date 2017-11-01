@@ -69,9 +69,17 @@ gdbgui com.github.spheras.desktopfolder
 
 To enable debug messages, run `set environment G_MESSAGES_DEBUG =all` in gdbgui's console.
 
-gdbgui will pause the program just before it starts running. This allows you to add breakpoints to the code before running the application. To open a source file, click the dropdown menu and open the `.vala` file that is wanted.
+gdbgui will go to the main method of the app (it will not be running yet). This allows you to add breakpoints to the code before running the application. To open a source file, click the dropdown menu and find the `.vala` file that you want.
 
-If you make a change, all you have to do is rebuild the app and reload the debugger:
+When you're ready, click the ↻ button at the top right (or press `r`) to start the application.
+
+- To restart the application from the beginning, press the ↻ button (or `r` key) at the top right again.
+- The ▶️ button (Continue, or `c` key) runs the application until it reaches a breakpoint.
+- The ⬇ arrow (Step, or `s` key) steps into the next function call. You will likely see machine instructions while using this, just continue stepping until you see the next part of the code (or use breakpoints).
+
+### When you make a change to the code
+
+If you make a change to the code, all you have to do is rebuild the app and reload the debugger:
 - `sudo ninja install`
 - Refresh the page with `F5`. Press Leave Page with `Enter` if it asks you to confirm.
 
