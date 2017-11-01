@@ -10,7 +10,7 @@ We use [[uncrustify|uncrustifying]] in order to keep the code style consistent a
 See the [[Uncrustifying|uncrustifying]] page for installing and using uncrustify.
 
 ## Coding
-Once you've set up uncrustify, see [[Building and Running]].
+Once you've set up uncrustify, see [[Building and Running]] (it's super easy).
 
 # Translating
 See [[Translating]].
