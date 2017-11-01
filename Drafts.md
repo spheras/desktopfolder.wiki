@@ -1,1 +1,1 @@
-[[Menus & Options Layout (draft)|Menus-&-Options-Layout-draft]]
+[Menus & Options Layout (draft)](https://github.com/spheras/desktopfolder/wiki/Menus-&-Options-Layout-(draft))
