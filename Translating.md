@@ -1,6 +1,6 @@
 Thank you for considering translating Desktop Folder!
 
-First, please follow the instructions on [Building and Running].
+First, please follow the instructions on [[Building and Running]].
 
 Then generate a pot file (in the `build` directory) with:
 ```
