@@ -57,7 +57,7 @@ meson configure -D vala_args=-g
 meson configure -D c_args=-g
 ```
 
-Next, we're going to download a debugging GUI.
+Next, we're going to set up a debugging GUI.
 # Installing a debugger
 ## gdbgui (recommended)
 
