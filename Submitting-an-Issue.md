@@ -3,7 +3,7 @@ If you're reporting a bug, please use this template:
 
 **For the title**, please describe the issue briefly but concisely.
 
-*Example*: "Error when opening image files with context menu option"
+*Example title*: "Error when opening image files with context menu option"
 
 ```
 ### Preface
