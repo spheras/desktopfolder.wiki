@@ -1,7 +1,7 @@
 # Bug reports
 If you're reporting a bug, please use this template:
 
-**Title**: Please describe the issue briefly but concisely.
+**For the title**, please describe the issue briefly but concisely.
 
 *Example*: "Error when opening image files with context menu option"
 
