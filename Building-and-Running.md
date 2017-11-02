@@ -85,8 +85,9 @@ When you're ready, click the ↻ button at the top right (or press `r`) to start
 
 ### When you make a change to the code
 
-If you make a change to the code, all you have to do is rebuild the app and reload the debugger:
+If you make a change to the code, all you have to do is rebuild the app, kill the running process and reload the debugger:
 - `sudo ninja install`
+- Kill the running process (either by sending a SIGKILL inside gdbgui or running `killall com.github.spheras.desktopfolder`)
 - Refresh the page with `F5`. Press Leave Page with `Enter` if it asks you to confirm.
 
 ## Nemiver
