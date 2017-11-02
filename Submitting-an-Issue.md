@@ -43,7 +43,8 @@ parenthesis around it), that would be helpful. See the example below. -->
 ### Terminal output
 <!-- Remove the two bashslashes before the backticks -->
 
-<!-- If you can, please run again with env G_MESSAGES_DEBUG=all. This shows debug messages and could make it easier to find what's causing the issue. -->
+<!-- If you can, please run again with env G_MESSAGES_DEBUG=all. This shows debug
+messages and could make it easier to find what's causing the issue. -->
 
 \```
 $ env G_MESSAGES_DEBUG=all com.github.spheras.desktopfolder
