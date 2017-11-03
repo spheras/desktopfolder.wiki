@@ -6,7 +6,7 @@ If you're planning on making a contribution, **you'll need to fork the repo.**
 
 If you're not sure how to fork or maintain a repo, take a look at GitHub's [fork a repo page](https://help.github.com/articles/fork-a-repo/#platform-linux). It'll show you how to fork, download your fork, set our repo as the upstream (original) branch and keep your fork up to date with our repo.
 
-*Note*: If you're only interested in trying out the latest changes, just `git clone` the repo.
+*Note: If you're only interested in trying out the latest changes, just `git clone` the repo.*
 
 ## Dependencies
 Once you've done that, download these dependencies:
