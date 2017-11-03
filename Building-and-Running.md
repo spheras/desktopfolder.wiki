@@ -1,15 +1,15 @@
 # Downloading
-
+## Forking
 First, you'll need to download the repository by cloning it with git.
 
-If you're planning on making a contribution, **you'll need to fork the repo.** If you're not sure how to fork and maintain a repo, take a look at GitHub's [fork a repo](https://help.github.com/articles/fork-a-repo/) page.
+If you're planning on making a contribution, **you'll need to fork the repo.**
 
-Then download your fork of the repository by cloning it with git:
-```bash
-git clone https://github.com/YOUR_USERNAME/desktopfolder.git
-```
+If you're not sure how to fork or maintain a repo, take a look at GitHub's [fork a repo page](https://help.github.com/articles/fork-a-repo/#platform-linux). It'll show you how to fork, download your fork, set our repo as the upstream (original) branch and keep your fork up to date with our repo.
 
-Make sure you have the dependencies:
+*Note*: If you're only interested in trying out the latest changes, just `git clone` the repo.
+
+## Dependencies
+Once you've done that, download these dependencies:
 ```
 libgee-0.8-dev
 libcairo2-dev
@@ -25,6 +25,7 @@ valac
 # Building and running
 
 ## First time configuring
+
 Next, you'll need to configure the build environment.
 ```bash
 meson build
