@@ -40,7 +40,7 @@ Finally, install and run Desktop Folder. Using `env G_MESSAGES_DEBUG=all` enable
 ```bash
 sudo ninja install && env G_MESSAGES_DEBUG=all com.github.spheras.desktopfolder
 ```
-If you're translating, you can stop here! Follow the rest of the instructions at [[Translating]].
+**If you're translating, you can stop here! Follow the rest of the instructions at [[Translating]].**
 
 
 # Running with a debugger
