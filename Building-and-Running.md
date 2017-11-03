@@ -2,7 +2,7 @@
 
 First, you'll need to download the repository by cloning it with git.
 
-If you're planning on making a contribution, **you'll need to fork the repo.** If you're not sure how to fork and maintain a repo, please look at GitHub's [fork a repo](https://help.github.com/articles/fork-a-repo/) page.
+If you're planning on making a contribution, **you'll need to fork the repo.** If you're not sure how to fork and maintain a repo, take a look at GitHub's [fork a repo](https://help.github.com/articles/fork-a-repo/) page.
 
 Then download your fork of the repository by cloning it with git:
 ```bash
@@ -21,8 +21,10 @@ meson
 valac
 ```
 
+
 # Building and running
-## Building for the first time
+
+## First time configuring
 Next, you'll need to configure the build environment.
 ```bash
 meson build
@@ -31,6 +33,7 @@ meson configure -D prefix=/usr
 ```
 This configures the build environment in the `build` directory and navigates inside it.
 
+
 ## Build, install and run the app with debug messages
 Finally, install and run Desktop Folder. Using `env G_MESSAGES_DEBUG=all` enables the output of debug messages.
 ```bash
@@ -38,8 +41,13 @@ sudo ninja install && env G_MESSAGES_DEBUG=all com.github.spheras.desktopfolder
 ```
 If you're translating, you can stop here! Follow the rest of the instructions at [[Translating]].
 
+
 # Running with a debugger
 A debugger can be really useful for locating the source of crashes and bugs.
+
+But it can also be useful for just understanding what the program does in an interactive step-by-step environment.
+
+
 ## Configure the build environment
 To get the most out of the debugger, you'll want to enable including debug information (e.g. variables) with the build. To do this, we're going to create a separate build directory.
 
@@ -58,15 +66,21 @@ meson configure -D c_args=-g
 ```
 
 Next, we're going to set up a debugging GUI.
+
+
 # Installing a debugger
+
 ## gdbgui (recommended)
 
 [gdbgui](https://github.com/cs01/gdbgui) is a debugger that runs in the browser.
+
 
 ### Installing gdbgui
 ```bash
 sudo pip install gdbgui --upgrade
 ```
+
+
 ### Using gdbgui
 Once you've installed gdbgui, run it with the Desktop Folder binary as an argument:
 ```bash
@@ -83,23 +97,26 @@ When you're ready, click the ↻ button at the top right (or press `r`) to start
 - The ⬇ arrow (Step, or `s` key) steps into the next function call. You will likely see machine instructions while using this, just continue stepping until you see the next part of the code (use breakpoints instead if you don't want to see the machine instructions).
 - To restart the application from the beginning, press the ↻ button (or `r` key) at the top right again.
 
-### When you make a change to the code
 
+### When you make a change to the code
 If you make a change to the code, all you have to do is rebuild the app, kill the running process and reload the debugger:
 - `sudo ninja install`
 - Kill the running process (either by sending a SIGKILL inside gdbgui or running `killall com.github.spheras.desktopfolder`)
 - Refresh the page with `F5`. Press Leave Page with `Enter` if it asks you to confirm.
+
 
 ## Nemiver
 Nemiver is GNOME's debugger GUI. Install Nemiver with `sudo apt install nemiver`.
 
 You might also need `glibc-source`. Install with `sudo apt install glibc-source`.
 
+
 ### Build, install and run the app with Nemiver
 Once you have Nemiver installed and have configured the debug build directory, use this one-liner command (instead of the one above) to run Desktop Folder with the debugger:
 ```bash
 sudo ninja install && env G_MESSAGES_DEBUG=all nemiver com.github.spheras.desktopfolder
 ```
+
 
 ### Using Nemiver
 Nemiver will pause the program just before it starts running. This allows you to add breakpoints to the code before running the application. To open a source file:
@@ -109,6 +126,7 @@ Nemiver will pause the program just before it starts running. This allows you to
 - Go back one directory (click the tab before `build`)
 - Go to the `src/` folder
 - Find and open the source file you want.
+
 
 # GTK Inspector
 To enable the GTK Inspector on your elementary installation:
