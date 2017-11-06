@@ -6,9 +6,8 @@ If you're reporting a bug, please use this template:
 *Example title*: "Error when opening image files with context menu option"
 
 ```
-### Preface
-<!-- Summary, explanation, context of the problem. Put notes here if you have nothing to
-put in this section. -->
+### Description
+<!-- Summary, explanation, context of the problem. -->
 
 
 ### Steps to reproduce
@@ -58,7 +57,7 @@ Here's a filled out example:
 **Title**: Error when opening image files with context menu option
 
 ```
-### Preface
+### Description
 Right clicking and opening Photos isn't working anymore. It seems it's stopped working
 since the recent update.
 
