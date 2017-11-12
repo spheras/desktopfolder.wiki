@@ -32,8 +32,6 @@ chmod +x .git/hooks/pre-commit
 
 uncrustify should now run automatically when you commit.
 
-*NOTE: The hook has not yet been verified to work. (This will be removed when it's been tested.)*
-
 
 ### Manually running uncrustify
 
