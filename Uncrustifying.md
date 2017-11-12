@@ -19,7 +19,7 @@ cd ~/Downloads && wget https://github.com/uncrustify/uncrustify/archive/uncrusti
 Test it with `uncrustify --version`. It should output `Uncrustify-0.65_f`.
 
 ## Using uncrustify
-### Setting up the pre-commit hook
+### Setup automatic uncrustifying 
 
 The pre-commit hook runs uncrustify for you automatically when you commit. This removes the need to manually run it.
 
