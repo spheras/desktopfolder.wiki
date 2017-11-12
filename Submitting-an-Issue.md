@@ -35,8 +35,7 @@ especially if it's related to something visual -->
 
 <!-- If you downloaded (cloned) it from GitHub, you can just write "master" for the
 version.
-If you can get the commit SHA that you built from as well (copy from `git log` and put
-parenthesis around it), that would be helpful. See the example below. -->
+If you can get the commit SHA that you built from as well (copy from `git log`), that would be helpful. See the example below. -->
 
 
 ### Terminal output
@@ -86,7 +85,7 @@ when I left click on it.
 
 ### System Information
 - OS: elementary OS 0.4 Loki
-- Desktop Folder version: master (b7268ed339b1dfab573e0f9f8bb1cca14f2f0c92)
+- Desktop Folder version: master b7268ed339b1dfab573e0f9f8bb1cca14f2f0c92
 
 
 ### Terminal output
