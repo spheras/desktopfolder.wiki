@@ -17,6 +17,8 @@ We use [[uncrustify|uncrustifying]] in order to keep the code style consistent a
 
 See the [[Uncrustifying|uncrustifying]] page for installing and using uncrustify (it's super easy).
 
+A pre-commit hook is available that automatically runs uncrustify when committing.
+
 ## Coding
 Once you've set up uncrustify, see [[Building and Running]].
 
