@@ -35,7 +35,8 @@ especially if it's related to something visual -->
 
 <!-- If you downloaded (cloned) it from GitHub, you can just write "master" for the
 version.
-If you can get the commit SHA that you built from as well (copy from `git log`), that would be helpful. See the example below. -->
+If you can get the commit SHA that you built from as well (copy from `git log`),
+that would be helpful. See the example below. -->
 
 
 ### Terminal output
