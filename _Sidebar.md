@@ -5,6 +5,7 @@
 ## <a name="sidebar-contributing"></a> Contributing
 * [[Contributing]]
 * [[Building and running]]
+* [[Build on Arch Linux]]
 * [[Uncrustifying]]
 * [[Packaging]]
 * [[Translating]]
