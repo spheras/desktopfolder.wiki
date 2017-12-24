@@ -11,11 +11,6 @@ cmake ..
 sudo make install
 ```
 
-All of that in one line:
-```bash
-cd ~/Downloads && wget https://github.com/uncrustify/uncrustify/archive/uncrustify-0.65.tar.gz && tar -xf uncrustify-0.65.tar.gz && cd uncrustify-uncrustify-0.65/cmake/ && cmake .. && sudo make install
-```
-
 Test it with `uncrustify --version`. It should output `Uncrustify-0.65_f`.
 
 ## Using uncrustify
