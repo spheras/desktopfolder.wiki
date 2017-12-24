@@ -47,7 +47,7 @@ sudo ninja install && env G_MESSAGES_DEBUG=all com.github.spheras.desktopfolder
 # Running with a debugger
 A debugger can be really useful for locating the source of crashes and bugs.
 
-But it can also be useful for just understanding what the program does in an interactive step-by-step environment.
+It can also be useful for just understanding what the program does in an interactive step-by-step environment.
 
 
 ## Configure the build environment
