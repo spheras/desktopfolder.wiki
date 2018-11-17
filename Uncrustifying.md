@@ -1,3 +1,5 @@
+This page is kept for reference, we'd prefer if anyone wanting to contribute manually formats code according to [elementary's code style](https://elementary.io/docs/code/reference#code-style).
+
 ## Installing uncrustify
 
 To easily install uncrustify 0.65, run the following in the terminal:
