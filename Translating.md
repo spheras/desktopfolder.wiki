@@ -2,7 +2,7 @@ Thank you for considering translating Desktop Folder!
 
 ## Web interface
 
-You can easily translate DesktopFolder [via Transifex](https://www.transifex.com/ubuntu-budgie/desktopfolder). We recommend this for most users.
+You can easily translate Desktop Folder [via Transifex](https://www.transifex.com/ubuntu-budgie/desktopfolder). We recommend this for most users.
 
 ## Manually translating or preparing the .pot file
 <details>
