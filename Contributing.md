@@ -11,7 +11,7 @@ See [[Submitting Issues]] for information about creating issues.
 See [[Building and Running]].
 
 ### Code style
-We loosely follow [elementary's code style guidelines](https://elementary.io/docs/code/reference#code-style). Please try to format code according to those guidelines.
+We loosely follow [elementary's code style guidelines](https://elementary.io/docs/code/reference#code-style). Please format code according to those guidelines.
 
 # Translating
 See [[Translating]].
