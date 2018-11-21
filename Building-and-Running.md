@@ -67,6 +67,13 @@ meson configure -D vala_args=-g
 meson configure -D c_args=-g
 ```
 
+If you want to use `perf` run this as well:
+```
+meson configure -D c_args="-g -fno-omit-frame-pointer"
+```
+
+See [this](https://stackoverflow.com/a/2229388) for information on how to use perf.
+
 Next, we're going to set up a debugging GUI.
 
 
